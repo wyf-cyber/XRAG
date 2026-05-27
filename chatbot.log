@@ -1,0 +1,17 @@
+2025-04-19 12:15:46,777 - datasets - INFO - PyTorch version 2.6.0 available.
+2025-04-19 12:15:46,966 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: moka-ai/m3e-base
+2025-04-19 12:15:50,421 - chatbot - INFO - 初始化 Embedding 模型: moka-ai/m3e-base，设备: cpu
+2025-04-19 12:15:50,423 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: moka-ai/m3e-base
+2025-04-19 12:15:53,558 - chatbot - INFO - 连接 Milvus Lite 本地数据库：milvus_data/milvus.db
+2025-04-19 12:15:54,155 - chatbot - INFO - 已有集合: ['demo_collection', 'vector_db']
+2025-04-19 12:15:54,155 - chatbot - INFO - Milvus 连接成功。
+2025-04-19 12:15:54,206 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: moka-ai/m3e-base
+2025-04-19 12:16:01,470 - chatbot - INFO - 初始化 Embedding 模型: moka-ai/m3e-base，设备: cpu
+2025-04-19 12:16:01,472 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: moka-ai/m3e-base
+2025-04-19 12:16:04,304 - chatbot - INFO - 连接 Milvus Lite 本地数据库：milvus_data/milvus.db
+2025-04-19 12:16:04,307 - chatbot - INFO - 已有集合: ['demo_collection', 'vector_db']
+2025-04-19 12:16:04,307 - chatbot - INFO - Milvus 连接成功。
+INFO:     Started server process [3795618]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:9881 (Press CTRL+C to quit)
